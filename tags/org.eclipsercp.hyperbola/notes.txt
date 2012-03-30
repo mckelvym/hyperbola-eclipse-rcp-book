@@ -1,0 +1,18 @@
+Here is a short list of differences between views and editors to 
+help you decide which to use for your application:
+
+ * Editors are shared between perspectives in the same window. 
+ For example, if you close an editor in one perspective, it is 
+ closed in all perspectives.
+ * Editors and views cannot be mixed in the same stack. For example, 
+ you can't drag and drop views and editors into the same location 
+ in the perspective.
+ * Views can be detached from a Workbench window.
+ * Views can be shown without a title.
+ * Editors add contributions to the main toolbar and menu whereas 
+ views add contributions to their local toolbar and menu. You can, 
+ however, associate action sets to appear when a view is active.
+ * It is possible to ask for the active editor even if the editor 
+ does not have focus. This makes it easier to synchronize views 
+ with editors, for example, linking outline-style views to the 
+ current editor.

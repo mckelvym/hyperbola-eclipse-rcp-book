@@ -1,0 +1,105 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?eclipse version="3.4"?>
+<plugin>
+
+   <extension
+         id="application"
+         point="org.eclipse.core.runtime.applications">
+      <application>
+         <run
+               class="org.eclipsercp.hyperbola.Application">
+         </run>
+      </application>
+   </extension>
+   <extension
+         point="org.eclipse.ui.perspectives">
+      <perspective
+            name="Hyperbola Perspective"
+            class="org.eclipsercp.hyperbola.Perspective"
+            id="org.eclipsercp.hyperbola.perspective">
+      </perspective>
+   </extension>
+   <extension
+         point="org.eclipse.ui.views">
+      <category
+            id="org.eclipsercp.hyperbola"
+            name="Contacts Category">
+      </category>
+      <view
+            category="org.eclipsercp.hyperbola"
+            class="org.eclipsercp.hyperbola.views.ContactsView"
+            icon="icons/sample.gif"
+            id="org.eclipsercp.hyperbola.views.ContactsView"
+            name="Contacts View">
+      </view>
+   </extension>
+   <extension
+         point="org.eclipse.ui.perspectiveExtensions">
+      <perspectiveExtension
+            targetID="org.eclipse.jdt.ui.JavaPerspective">
+         <view
+               id="org.eclipsercp.hyperbola.views.ContactsView"
+               ratio="0.5"
+               relationship="right"
+               relative="org.eclipse.ui.views.TaskList">
+         </view>
+      </perspectiveExtension>
+   </extension>
+   <extension
+         point="org.eclipse.help.contexts">
+      <contexts
+            file="contexts.xml">
+      </contexts>
+   </extension>
+   <extension
+         point="org.eclipse.ui.editors">
+      <editor
+            class="org.eclipsercp.hyperbola.editors.chat.ChatEditor"
+            contributorClass="org.eclipse.ui.texteditor.BasicTextEditorActionContributor"
+            icon="icons/chat.gif"
+            id="org.eclipsercp.hyperbola.editors.chat"
+            name="Chat">
+      </editor>
+   </extension>
+   <extension
+         id="org_eclipsercp_hyperbola_product"
+         point="org.eclipse.core.runtime.products">
+      <product
+            application="org.eclipsercp.hyperbola.application"
+            name="Hyperbola Chat Client">
+         <property
+               name="appName"
+               value="Hyperbola Chat Client">
+         </property>
+      </product>
+   </extension>
+   <extension
+         id="product"
+         point="org.eclipse.core.runtime.products">
+      <product
+            application="org.eclipsercp.hyperbola.application"
+            name="Hyperbola Chat Client">
+         <property
+               name="appName"
+               value="Hyperbola Chat Client">
+         </property>
+         <property
+               name="windowImages"
+               value="icons/hyperbola.gif,icons/hyperbola_32x32.gif,icons/hyperbola_48x48.gif,icons/hyperbola_64x64.gif,icons/hyperbola_128x128.gif">
+         </property>
+         <property
+               name="preferenceCustomization"
+               value="plugin_customization.ini">
+         </property>
+         <property
+               name="aboutImage"
+               value="icons/hyperbola_64x64.gif">
+         </property>
+         <property
+               name="aboutText"
+               value="Hyperbola &quot;chat client&quot; from the &quot;Eclipse Rich Client Platform&quot; book.">
+         </property>
+      </product>
+   </extension>
+
+</plugin>
