@@ -17,7 +17,7 @@ package org.eclipsercp.hyperbola.model;
 import java.util.ArrayList;
 import java.util.List;
 
-import org.eclipse.jface.util.ListenerList;
+import org.eclipse.core.runtime.ListenerList;
 
 public class ContactsGroup extends Contact {
 	private List entries;
